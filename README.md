@@ -47,4 +47,4 @@ The project is built using the ASP.NET Core MVC framework for the backend logic 
  
 ## UI Design
 
-Figma Design   : <a href="https://www.figma.com/design/YEUU6Z9rRieZgL7QO0mH3s/Tour-Buddy?node-id=37-2&t=8YnxkUuVlcFhxRGr-1">Figma Design Link</a>
+Figma Design   : <a href="https://www.figma.com/design/TbF5Q497i2OSwc5hPm5JcW/Turbo-Food?node-id=0-1&p=f&t=1Kcgdsl8tUR1hGRX-0">Figma Design Link</a>
